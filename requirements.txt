@@ -1,0 +1,37 @@
+# Core LangChain & LangGraph
+langchain>=1.0.0
+langchain-core>=1.0.0
+langchain-community>=0.4.0
+langchain-classic>=1.0.0
+langchain-text-splitters>=1.0.0
+langchain-google-genai>=4.0.0
+langchain-huggingface>=1.0.0
+langchain-chroma>=1.0.0
+langchain-tavily>=0.2.0
+langgraph>=1.0.0
+langgraph-prebuilt>=1.0.0
+langgraph-checkpoint-sqlite>=3.0.0
+langgraph-supervisor>=0.0.30
+
+# Vector Store & Embeddings
+chromadb>=1.0.0
+sentence-transformers>=5.0.0
+
+# UI & API
+streamlit>=1.40.0
+fastapi>=0.115.0
+uvicorn>=0.30.0
+requests>=2.31.0
+
+# Document Processing & Data Models
+pydantic>=2.10.0
+pypdf>=5.0.0
+reportlab>=4.2.0
+python-dotenv>=1.0.0
+typing-extensions>=4.12.0
+
+# Security & Integrations (Proyecto 05 - SOC Multi-Agent)
+vt-py>=0.18.0
+google-api-python-client>=2.150.0
+google-auth-httplib2>=0.2.0
+google-auth-oauthlib>=1.2.0

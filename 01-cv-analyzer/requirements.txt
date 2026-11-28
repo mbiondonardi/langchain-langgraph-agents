@@ -1,0 +1,7 @@
+langchain-core>=1.0.0
+langchain-google-genai>=4.0.0
+pydantic>=2.10.0
+pypdf>=5.0.0
+python-dotenv>=1.0.0
+reportlab>=4.2.0
+streamlit>=1.40.0
